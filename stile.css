@@ -1,0 +1,9 @@
+body { margin: 0; background: #fff7ec; color: #4a2a14; font: 17px/1.55 system-ui, -apple-system, "Segoe UI", sans-serif; }
+main { max-width: 760px; margin: 0 auto; padding: 32px 16px 48px; }
+h1 { color: #d9481f; font-size: 28px; line-height: 1.2; }
+h2 { color: #a8341c; font-size: 21px; margin-top: 32px; }
+a { color: #c2410c; }
+.lingue { font-size: 15px; }
+.icona { display: block; border-radius: 36px; margin: 8px 0 24px; }
+.piede { margin-top: 40px; font-size: 14px; color: #8a5a3a; }
+li { margin-bottom: 8px; }
